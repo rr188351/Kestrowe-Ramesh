@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Montserrat:wght@800&family=Source+Sans+3:wght@400;600;700&display=swap');
+@import 'tailwindcss';
+
+/* Approved Kestrowe tokens (see public/kestrowe-tokens.json) */
+@theme {
+  --color-navy: #102f44;
+  --color-navy-dark: #0a2131;
+  --color-steel: #24516a;
+  --color-orange: #b9470b;
+  --color-orange-dark: #9e3c09;
+  --color-orange-darker: #863307;
+  --color-supporting: #3f515d;
+  --color-muted: #687985;
+  --color-line: #b7c2c9;
+  --color-mist: #f5f7f8;
+  --color-sand: #f7eee7;
+  --color-error: #b42318;
+  --color-success: #28764a;
+
+  --font-heading: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif;
+  --font-sans: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+}
+
+@utility type-h1 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 40px;
+  @media (width >= 64rem) {
+    font-size: 52px;
+    line-height: 56px;
+  }
+}
+
+@utility type-h2 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 34px;
+  @media (width >= 64rem) {
+    font-size: 40px;
+    line-height: 46px;
+  }
+}
+
+@utility type-h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  @media (width >= 64rem) {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
+
+@utility type-h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-padding-top: 8.5rem;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #ffffff;
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 3px solid var(--color-navy);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

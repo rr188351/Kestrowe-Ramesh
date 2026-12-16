@@ -1,0 +1,10 @@
+{
+  "description": "A mobile-friendly roofing website for Hamilton and Niagara homeowners and property managers to explore services, request free quotes, and access 24/7 emergency help.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

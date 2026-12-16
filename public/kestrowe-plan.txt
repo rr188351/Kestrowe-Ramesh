@@ -1,0 +1,364 @@
+KESTROWE ROOFING
+Mobile-first UX and brand specification for manual Figma production
+
+This is a text-only assignment reference. Create all visuals, screens and
+identity assets manually. Text in [brackets] needs verified business information.
+
+01 / EXPERIENCE STRATEGY
+
+Emergency homeowner: Show a labelled 24/7 call action above the fold. An
+active leak or exposed roof leads to the phone, not a required form. Describe
+the verified service precisely: 24/7 emergency roof tarping after storms.
+
+Planning homeowner: Surface services, quote expectations, warranty coverage
+and authentic customer evidence. Explain that roof size, material, access and
+the condition found at inspection can affect the quote. Do not invent prices.
+Primary action across the homepage: “Request a free inspection.”
+
+Property manager: Offer “Request licence and insurance information,” with a
+verified email or contact destination. Make written scopes, applicable warranty
+terms and service areas easy to find without completing a quote.
+
+02 / BRAND FOUNDATIONS
+
+Direction: Dependable local protection. Use strong type, restrained colour
+and plain language. Kestrowe is a family-run residential roofer founded in 2021,
+with four crews serving Hamilton and the Niagara Region.
+
+Three concepts to sketch manually:
+1. Kestrel roofline: Two overlapping roof planes suggest a wing or letter K
+   through negative space. Test whether it still reads without the wordmark.
+2. Structural K (recommended): A vertical support and two pitched beams form a
+   compact K. Test it in one colour at small header size and at vehicle scale.
+3. Protective gable: Put a gable and compact KR inside a plain enclosure. Keep
+   local wording outside the small mark so it stays legible.
+
+Colour tokens:
+  Navy / #102F44       Main text, dark surfaces, emergency call button
+  Blue / #24516A       Secondary emphasis and outline icons
+  Orange / #B9470B     Primary actions and limited urgency accents
+  Slate / #3F515D      Supporting text
+  Slate / #687985      Secondary text on white and default input outlines
+  Line / #B7C2C9       Decorative borders only
+  Mist / #F5F7F8       Alternating backgrounds
+  Sand / #F7EEE7       Emergency panel
+  White / #FFFFFF      Main surface and reverse text
+  Error / #B42318      Error text and outlines
+  Success / #28764A    Confirmation icons paired with text
+
+Use Barlow Semi Condensed for headings and Source Sans 3 for copy and
+controls. Mobile size/line-height in px: Display 42/44, H1 36/40, H2 30/34,
+H3 24/29, H4 20/26, large body 18/28, body 16/24, labels 16/20, and
+supporting text 14/20. Headings 600–700; body 400; labels and buttons 600.
+Desktop: H1 52/56, H2 40/46 and H3 28/34; keep body at 16/24 or larger.
+
+Use a 24 px outline icon grid with one 2 px stroke style. Label actions with
+words. Use spacing tokens 4, 8, 12, 16, 24, 32, 40, 48, 56, 64, 80 and 96 px.
+Radius: 6 px for buttons and inputs, 8 px for cards, 12 px for image crops.
+Use borders rather than shadows by default. Use authentic, permission-cleared
+roofing photos when available; no generated assets are needed.
+
+03 / HOMEPAGE BUILD SPECIFICATION
+
+Base: 390 × 844 px viewport, 358 px content width, 16 px side margins. Use four
+stretch columns with 16 px gutters. Stack content in Auto Layout; dimensions
+below are minimums or crop sizes, not clipping limits. Use 56–64 px between
+section boundaries and content, 12–16 px between heading and copy, and
+24 px before key actions. Aim for 44 × 44 px minimum interactive targets.
+
+1. HEADER / Immediate identification and access
+   Visible label: “24/7 emergency roof tarping after storms.”
+   Actions: “Call 24/7” and “Menu.” Keep the visible emergency call action
+   in the first viewport, even at 320 px. Use 72 px minimum for the main row,
+   about 148 × 40 px for the logo area and 44 px minimum for controls. If
+   placed in a dedicated utility row, let it wrap instead of truncating.
+   Menu: Services, Warranty & credentials, Service areas, Contact and
+   Request a free inspection. The urgent path must not be behind the menu.
+
+2. HERO / Explain service, location and next step
+   Eyebrow: “Residential roofing in Hamilton and Niagara”
+   Heading: “A dependable roof starts with a clear, honest assessment.”
+   Copy: “Get help with a roof replacement, repair or storm damage. Start
+   with a free roof inspection and a written quote.”
+   Actions: “Request a free inspection” and “Explore roofing services.”
+   Stack two 52 px actions with 12 px between them. Put a real photo after
+   the actions, with a suggested crop of 358 × 224 px. Use 48 px top padding.
+   The photo supports credibility without pushing the next step offscreen.
+
+3. TRUST / Make the commitments easy to verify
+   Heading: “Know where you stand before work begins.”
+   Copy: “Start with a free roof inspection and review a written quote before
+   deciding how to proceed.”
+   Rows: Licensed and insured; Free roof inspections; Written quotes;
+   10-year workmanship warranty. Explain coverage or eligibility only once
+   confirmed. Offer “Request licence and insurance information.”
+   Stack four rows, minimum 88 px each, with 16 px internal padding, a
+   40 px icon container and 12 px gaps. Use words, not decorative seals.
+
+4. EMERGENCY / Give urgent visitors an immediate way out of browsing
+   Heading: “Water coming in after a storm?”
+   Copy: “Kestrowe provides 24/7 emergency roof tarping after storms.
+   Call to explain what is happening at your property.”
+   Action: “Call the 24/7 emergency line.”
+   Sand panel, 4 px orange leading border, 24 px padding, 56 px full-width
+   button. Add: “Do not climb onto the roof. If anyone is in immediate danger,
+   move to safety and contact emergency services.” Do not imply dispatch or
+   promise a response time.
+
+5. SERVICES / Let visitors identify a match
+   Heading: “Roofing services for Hamilton and Niagara homes”
+   Copy: “Choose the service that best matches your property’s needs.”
+   Card titles and copy:
+   • Asphalt shingle roof replacement — Replace worn or damaged shingles.
+   • Metal roofing — Explore metal roofing options for your home.
+   • Roof leak repairs — Have an active or recurring leak assessed.
+   • Storm damage repairs — Get roofing damage assessed after a storm.
+   • Ice-dam damage repairs — Address damage and leaks related to ice buildup.
+   • Eavestroughs and gutters — Repair or replace roof drainage components.
+   • Skylight installation — Plan a skylight suited to your roof.
+   Stack 358 px cards with 20 px padding and 16 px gaps; allow text to reflow.
+   Link cards only if service detail exists. Otherwise keep cards descriptive
+   and add one action: “Not sure? Request a free inspection.”
+
+6. WHY KESTROWE / Connect local experience to accountability
+   Heading: “Local crews. Written commitments.”
+   Copy: “Kestrowe is a family-run roofing company founded in 2021 by an
+   experienced local roofer. Four crews serve Hamilton and the Niagara Region.”
+   Highlight written scopes and the 10-year workmanship warranty. Add
+   “Ask about warranty coverage” with a verified contact destination.
+   Navy surface, white text, 64 px vertical padding; use stacked rows with
+   16 px padding and simple dividers. Avoid unsupported heritage claims.
+
+7. REVIEWS / Help comparison shoppers evaluate real experiences
+   Heading: “What local homeowners say”
+   Copy: “Read feedback from homeowners who have worked with Kestrowe.”
+   Use a 358 px card, 24 px padding and flexible height. Prefer an ordinary
+   stack. If using a carousel, use manual 44 px controls and a text position.
+   Label any Figma-only example “[Verified customer review goes here].”
+   Hide the section from public use until real reviews are available; use
+   “Read more customer feedback” only when a verified destination exists.
+
+8. PROCESS / Set expectations before visitors request a quote
+   Heading: “What happens after you get in touch”
+   Copy: “Know the next step before making a decision.”
+   Sequence: Tell us about the property → Arrange an inspection → Review the
+   written quote → Schedule approved work → Receive applicable documentation.
+   Use 32 px numbered markers with 24–32 px between steps; keep descriptions
+   to one or two lines where practical. CTA: “Request a free inspection.”
+
+9. SERVICE AREAS / Confirm regional fit without inventing boundaries
+   Heading: “Serving Hamilton and the Niagara Region”
+   Copy: “Contact us to confirm whether we can service your property.”
+   Use two simple region rows at least 48 px high. A schematic is optional;
+   avoid drawing a precise boundary. CTA: “Confirm your service area,” linked
+   to verified contact details. Matching postal-code format is not proof of
+   service availability.
+
+10. FINAL CTA / Offer a clear, low-commitment first step
+    Heading: “Start with a free roof inspection.”
+    Copy: “Tell us what’s happening at your property. We’ll review your
+    request and contact you about the next step.”
+    Actions: “Request a free inspection” and “Call Kestrowe.”
+    Use a navy panel with 56 px vertical padding and stacked 52 px actions.
+    Do not promise a turnaround time or an appointment on submission.
+
+11. FOOTER / Make contact and business details findable
+    Heading: “Kestrowe Roofing”
+    Copy: “Family-run residential roofing in Hamilton and the Niagara Region.”
+    Include verified [Phone number], [Email address], services, service area,
+    credentials/warranty, privacy and the 24/7 call action. Do not hide
+    contact details in accordions. Use 48 px top padding, 24 px bottom
+    padding, 32 px group gaps and minimum 44 px interactive rows.
+
+04 / QUOTE REQUEST FLOW
+
+Shared: Use 358 px content width on the 390 px frame, 52 px inputs and a
+labelled progress indicator (“Step 1 of 7 — Service”, etc.). Allow up to
+84 px for the action area plus device safe-area padding if pinned; prevent
+overlap with focused fields or the keyboard. Back preserves answers within
+the flow; do not imply that a draft survives closing the tab. After invalid
+Continue, show inline errors and focus the error summary where there are
+multiple invalid fields. Use visible labels, native input semantics and
+explicit required/optional labels.
+
+1 OF 7 — SERVICE
+   “What can we help with?”
+   “Choose the option that best matches your project.”
+   Required single-select radio group: seven homepage services, “Not sure —
+   I need an inspection,” or “Other roofing request.” Ask for an explanation
+   in step 6 only if Other is selected.
+   Error: “Select a roofing service, or choose ‘Not sure.’”
+   Back returns to entry; Continue goes to urgency. Group choices under a
+   legend with the whole row tappable.
+
+2 OF 7 — URGENCY
+   “Is this an emergency?”
+   “Tell us if water is coming in, the roof is exposed, or you’re unsure.”
+   Required radios: “Yes — active water entry or exposed roof,” “I’m not
+   sure,” and “No — this is a planned repair or replacement.”
+   Yes or unsure immediately reveals “Call the 24/7 emergency line” and
+   “Do not wait for an online response if you need urgent help.” The telephone
+   action does not validate or submit the form. Keep “Continue for follow-up”
+   as secondary only if the business can receive those requests; otherwise
+   offer return home and a later non-urgent path. Never auto-dial. Provide
+   the same phone access directly from the homepage and the form header.
+   Error: “Select whether the roofing issue is urgent.”
+   Back goes to service; Continue goes to location. Announce the new panel
+   politely while keeping focus on the chosen radio.
+
+3 OF 7 — LOCATION
+   “Where is the property?”
+   “Enter the address where the roofing work is needed.”
+   Fields: street address (text), unit (optional text), city/community
+   (text), province (select, Ontario preselected), and postal code (text).
+   Accept lowercase and omitted spaces; format as A1A 1A1. Use address
+   autocomplete tokens, but allow manual entry.
+   Errors: “Enter the property’s street address.” / “Enter the city or
+   community.” / “Select a province.” / “Enter a valid Canadian postal code,
+   such as L8P 1A1.”
+   Back goes to urgency; Continue goes to property type. Outside normal
+   coverage, say “Kestrowe will need to confirm service availability” and let
+   the user continue.
+
+4 OF 7 — PROPERTY
+   “What type of property is it?”
+   “Choose the description that comes closest.”
+   Radios: Detached, semi-detached, townhouse, multi-unit residential,
+   other residential, or not sure. Optional separate role field: homeowner,
+   property manager, owner/landlord, authorized representative, or other.
+   Keep property type and visitor role distinct. Storey count is optional.
+   Error: “Select a property type, or choose ‘Not sure.’”
+   Back goes to location; Continue goes to contact. Associate each group
+   with a visible legend and use plain text instead of icon-only labels.
+
+5 OF 7 — CONTACT
+   “How should Kestrowe contact you?”
+   “Choose how you’d like to hear from us and enter the details we need.”
+   Collect name and preferred method (phone or email; include text only if
+   supported). Show and require the matching phone or email field. Use tel
+   or email input types and autocomplete. Only add contact times if used.
+   Errors: “Enter your name.” / “Choose how you’d like us to contact you.” /
+   “Enter a valid phone number.” / “Enter a valid email address.”
+   Back goes to property; Continue goes to details. Explain that the details
+   are used to respond to this request. Keep marketing opt-in separate and
+   unchecked if one is ever introduced.
+
+6 OF 7 — DETAILS AND PHOTOS
+   “Add any helpful project details”
+   “Tell us what you’ve noticed. If it’s safe, you can attach photos taken
+   indoors or from the ground. Do not climb onto the roof.”
+   Add a textarea and optional native file picker. Require a short
+   description only for Other. For prototyping, test up to five JPEG/PNG
+   files at 10 MB each; confirm and state actual limits before production.
+   Errors: “Describe the roofing request.” / “Choose a JPEG or PNG photo.” /
+   “This photo is over 10 MB.” / “You can add up to five photos.” /
+   “This photo couldn’t upload. Try again or remove it.”
+   Back goes to contact; “Review request” goes to review. Each upload lists
+   filename, status and Remove/Retry where relevant; announce status without
+   interrupting typing. The user can continue without optional photos.
+
+7 OF 7 — REVIEW
+   “Review your request”
+   “Check your details before sending them to Kestrowe Roofing.”
+   Show each answer group with a named Edit action (e.g. “Edit property
+   location”). Save edits and return directly to Review. Back goes to
+   details. “Send quote request” submits; for the urgent follow-up branch,
+   use “Send follow-up request” and repeat the 24/7 call option.
+   Revalidate required values. While sending, show “Sending…” and prevent
+   duplicate submissions. If sending fails, keep entered data in the
+   current form and show “We couldn’t send your request. Try again or call
+   Kestrowe at [Phone number].” Focus the error summary. Do not show
+   confirmation until the request is acknowledged.
+
+CONFIRMATION — OUTSIDE THE PROGRESS COUNT
+   “Your request has been sent”
+   “We’ll review your request and contact you using your preferred method.
+   This is not an appointment confirmation.”
+   No fields. Show service and preferred contact method; include a reference
+   only if generated. Move focus to the heading and pair any check icon
+   with visible text. Offer “Return to homepage” and “Explore services.”
+   For urgent follow-up, lead with “Call the 24/7 emergency line” and repeat
+   “Do not wait for an online response if you need urgent help.”
+   Back should not restore a submission-ready duplicate of the sent request.
+
+05 / COMPONENTS AND STATES
+
+Header/navigation: Closed and open states; current link uses an underline
+or marker and accessible current-page state. A modal menu supports Escape,
+contains focus while open and returns focus to Menu when closed.
+Buttons: Orange primary, navy-outline secondary, navy emergency. Minimum
+52 px high with 20 px horizontal padding. Hover darkens; pressed is visibly
+distinct; focus uses a 3 px contrasting ring with 2 px offset. Disabled has
+no hover treatment. Loading retains width and includes a text status.
+Service cards: White, 8 px radius, 20 px padding. Static cards do not react
+to hover; linked cards show border change and a visible focus ring.
+Trust rows: Icon, short heading and factual copy. Only an actual credential
+or contact link has interactive states.
+Review cards: Verified quote and attribution. If grouped in a carousel,
+controls support keyboard focus and disabled endpoints; no auto-rotation.
+Inputs: 52 px tall, 6 px radius, solid visible border, persistent label.
+Focus uses a navy outline; error uses border plus actionable text; success
+text is useful for uploads, not necessary for routine typing. Textareas can
+grow from 128 px. Read-only, disabled and error are distinct.
+Radios and checkboxes: 24 px control within a minimum 56 px row. Use native
+checked indicators, visible focus and grouped error text. Radio is single
+choice; checkbox is independent. Neither relies on colour alone.
+Progress: Step number plus label and optional 4–6 px bar. Expose the step in
+text. Do not style noninteractive future steps as links.
+Emergency banner: Warm surface, visible urgency label and 56 px phone
+button. If tested as a sticky bar, reserve content and safe-area space.
+Confirmation and errors: Icon plus text; share an alert component for
+success, failure and informational states. Retry and phone alternatives
+remain accessible after failures.
+
+06 / FIGMA ORGANIZATION AND PROTOTYPE
+
+01 — Brand Identity: Strategy, three manually drawn studies, chosen mark,
+one-colour variants and minimum-size checks.
+02 — Design System: Colour and spacing variables, type styles, grid, icons.
+03 — Homepage: Main 390 px design plus 320 px stress check, 768 px tablet
+and 1440 px desktop if needed. Let page height grow.
+04 — Quote Request Flow: Standard path, urgent/unsure branch, edit loop,
+validation, upload failure, submission failure and receipt.
+05 — Components & States: Interactive component sets and annotations.
+06 — UX Decisions: Rationale, task walkthroughs and content verification log.
+
+Grids: 320 px = 4 columns / 16 px margins / 12 px gaps; 390 px = 4 / 16 / 16;
+768 px = 8 / 32 / 20; 1440 px = 12 / 120 / 24. Keep a 1200 px desktop content
+maximum. Use Auto Layout with Hug for copy and Fill for rows and inputs.
+Example names: Colour/Action/Primary, Type/Heading/H1/Mobile,
+Button/Primary (State=Focus), Quote/02-Urgency/Emergency-Selected.
+Use prototype annotations for calling and submission if these actions are
+simulated. Never point an assignment prototype at a made-up real number.
+
+07 / RATIONALE AND REVIEW GATES
+
+Navy, restrained orange and a structural monogram suggest protection without
+claiming long company history. Homeowners planning work get a clear path from
+services to written quotes and authentic customer evidence. Property managers
+get a direct route to verify credentials and warranty terms. Urgent callers
+can act without supplying personal data or relying on an online reply.
+Preserved answers, optional photos and an editable review keep the form
+manageable. Visible labels, generous touch targets and text-based statuses
+reduce dependence on precise gestures, colour and icons.
+
+Before presentation, walk through these tasks:
+[ ] Emergency: At 320 and 390 px, find the call action without scrolling.
+    On the urgency step, test both Yes and Unsure; calling bypasses the form.
+[ ] Comparison: Find the right service, understand what affects the quote,
+    find warranty information, and begin a free inspection request.
+[ ] Credentials: Find a verified contact route, written scope information
+    and the warranty without starting a quote.
+[ ] Credibility: Verify legal licensing wording, insurance claims, warranty
+    terms, contact details, reviews, service boundaries and photo permissions.
+[ ] Hierarchy and consistency: Check that actions have unambiguous labels,
+    spacing and type tokens match, and 320 px layouts wrap without clipping.
+[ ] Accessibility: Check WCAG AA contrast (4.5:1 for ordinary text; 3:1 for
+    essential UI boundaries and large text), keyboard order, visible focus,
+    200% zoom/reflow and readable error, progress and success states.
+[ ] Validation: Try no selection, lowercase postal code, a bad contact
+    value, a failed photo, an outside-area address and an edited answer.
+[ ] Recovery: Back preserves answers. Retry keeps data. Double-tap does
+    not send duplicates. Receipt gives a next step, Home and a contact path.
+[ ] Assignment compliance: All Figma visuals are manually created. No
+    invented reviews, ratings, addresses, licence numbers or certifications.

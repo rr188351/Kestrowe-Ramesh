@@ -1,0 +1,45 @@
+{
+  "colour": {
+    "Brand/Navy": "#102F44",
+    "Brand/Blue": "#24516A",
+    "Brand/Orange": "#B9470B",
+    "Text/Supporting": "#3F515D",
+    "Neutral/Slate": "#687985",
+    "Border/Decorative": "#B7C2C9",
+    "Surface/Mist": "#F5F7F8",
+    "Surface/Sand": "#F7EEE7",
+    "Surface/White": "#FFFFFF",
+    "Status/Error": "#B42318",
+    "Status/Success": "#28764A"
+  },
+  "colourAliases": {
+    "Action/Primary": "Brand/Orange",
+    "Action/Emergency": "Brand/Navy"
+  },
+  "spacingPx": [4, 8, 12, 16, 24, 32, 40, 48, 56, 64, 80, 96],
+  "radiusPx": {
+    "Control": 6,
+    "Card": 8,
+    "Image": 12
+  },
+  "typography": {
+    "Heading/Display/Mobile": { "family": "Barlow Semi Condensed", "weight": 700, "sizePx": 42, "lineHeightPx": 44 },
+    "Heading/H1/Mobile": { "family": "Barlow Semi Condensed", "weight": 700, "sizePx": 36, "lineHeightPx": 40 },
+    "Heading/H2/Mobile": { "family": "Barlow Semi Condensed", "weight": 700, "sizePx": 30, "lineHeightPx": 34 },
+    "Heading/H3/Mobile": { "family": "Barlow Semi Condensed", "weight": 600, "sizePx": 24, "lineHeightPx": 29 },
+    "Heading/H4/Mobile": { "family": "Barlow Semi Condensed", "weight": 600, "sizePx": 20, "lineHeightPx": 26 },
+    "Heading/H1/Desktop": { "family": "Barlow Semi Condensed", "weight": 700, "sizePx": 52, "lineHeightPx": 56 },
+    "Heading/H2/Desktop": { "family": "Barlow Semi Condensed", "weight": 700, "sizePx": 40, "lineHeightPx": 46 },
+    "Heading/H3/Desktop": { "family": "Barlow Semi Condensed", "weight": 600, "sizePx": 28, "lineHeightPx": 34 },
+    "Body/Large": { "family": "Source Sans 3", "weight": 400, "sizePx": 18, "lineHeightPx": 28 },
+    "Body/Default": { "family": "Source Sans 3", "weight": 400, "sizePx": 16, "lineHeightPx": 24 },
+    "Body/Supporting": { "family": "Source Sans 3", "weight": 400, "sizePx": 14, "lineHeightPx": 20 },
+    "UI/Label": { "family": "Source Sans 3", "weight": 600, "sizePx": 16, "lineHeightPx": 20 }
+  },
+  "grids": {
+    "SmallMobile": { "widthPx": 320, "columns": 4, "marginPx": 16, "gutterPx": 12 },
+    "Mobile": { "widthPx": 390, "columns": 4, "marginPx": 16, "gutterPx": 16 },
+    "Tablet": { "widthPx": 768, "columns": 8, "marginPx": 32, "gutterPx": 20 },
+    "Desktop": { "widthPx": 1440, "columns": 12, "marginPx": 120, "gutterPx": 24 }
+  }
+}
