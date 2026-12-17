@@ -22,7 +22,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # The hero photo (*.jpg) is stored with Git LFS, so it must be pulled for the build.
+          # Images (*.jpg/*.webp) are stored with Git LFS, so they must be pulled for the build.
           lfs: true
 
       - name: Set up pnpm
@@ -35,15 +35,34 @@ jobs:
         with:
           node-version: 22
           cache: pnpm
+          cache-dependency-path: |
+            pnpm-lock.yaml
+            demo/pnpm-lock.yaml
 
-      - name: Install dependencies
+      - name: Install dependencies (site)
         run: pnpm install --frozen-lockfile
+
+      - name: Install dependencies (demo)
+        run: pnpm install --frozen-lockfile
+        working-directory: demo
 
       - name: Build site
         run: pnpm build
         env:
           # Project site is served from https://<user>.github.io/Kestrowe-Ramesh/ so Vite needs the sub-path base.
           BASE_PATH: /Kestrowe-Ramesh/
+
+      - name: Build demo
+        run: pnpm build
+        working-directory: demo
+        env:
+          # The demo is published under the project site at /Kestrowe-Ramesh/demo/.
+          BASE_PATH: /Kestrowe-Ramesh/demo/
+
+      - name: Assemble demo into the site
+        run: |
+          mkdir -p dist/demo
+          cp -R demo/dist/. dist/demo/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

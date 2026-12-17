@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" data-theme="rose">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="An independent homepage design proposal for École Globale International Girls’ School.">
+  <title>École Globale | Homepage Design Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--canvas:#faf5f5;--bloom:#ead4ed;--tint:#f3e2eb;--milk:#fdf7fa;--edge:#d5bfcf;--accent:#78364a;--deep:#281f2d;--hero:41,26,40;--shadow:rgba(77,39,66,.13);--ink:#28232b;--muted:#534b52;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif}
+    :root[data-theme=teal]{--canvas:#f1f8f7;--bloom:#cce9e0;--tint:#dceeea;--milk:#f3fbf9;--edge:#b7cecb;--accent:#215b55;--deep:#172c2e;--hero:18,43,43;--shadow:rgba(31,86,83,.14)}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;color:var(--ink);font:1rem/1.6 var(--sans);background:radial-gradient(ellipse at 92% 10%,var(--bloom),transparent 49rem),var(--canvas)}
+    h1,h2,h3,p,figure,ol{margin:0}
+    h1,h2,h3{line-height:1.1}
+    h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.038em}
+    h2{font-size:clamp(2.2rem,4vw,3.75rem)}
+    h3{font-size:1.32rem}
+    p{max-width:66ch}
+    a{color:inherit}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    button:disabled{cursor:default}
+    img{display:block;width:100%;object-fit:cover}
+    [hidden]{display:none!important}
+    :focus-visible{outline:2px solid currentColor;outline-offset:4px}
+    [id]{scroll-margin-top:6.5rem}
+    .wrap{width:min(calc(100% - 3rem),1240px);margin-inline:auto}
+    .skip{position:fixed;top:.6rem;left:.6rem;z-index:9;background:white;padding:.75rem;transform:translateY(-160%)}
+    .skip:focus{transform:none}
+    .notice{color:#fff;background:var(--deep);font-size:.875rem}
+    .notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
+    .notice p{padding-block:.5rem}
+    .notice a,.text-link,.nav a,.brand{display:inline-flex;align-items:center;min-height:44px}
+    .notice a,.text-link{gap:.35rem;text-underline-offset:.24em;font-weight:700;overflow-wrap:anywhere}
+    .notice a{text-decoration:none}
+    .notice a:hover{text-decoration:underline}
+    .topbar{position:sticky;top:0;z-index:5;background:#fffffff0;border-bottom:1px solid #fff;box-shadow:0 1px 0 var(--edge);backdrop-filter:blur(18px)}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.15rem;padding-block:.6rem;min-height:74px}
+    .brand{gap:.6rem;text-decoration:none;flex:none}
+    .crest{width:34px;height:40px;flex:none;color:var(--accent)}
+    .brand strong{display:block;font:700 1.22rem/1.1 var(--serif)}
+    .brand span span{display:block;font-size:.875rem;color:var(--muted)}
+    .nav{display:flex;align-items:center;justify-content:center;gap:0 clamp(.35rem,1.3vw,1.25rem);flex-wrap:wrap}
+    .nav a{font-size:.875rem;font-weight:700;text-decoration:none}
+    .nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.25em}
+    .nav-actions{display:flex;align-items:center;gap:.5rem}
+    .theme,.menu{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:1px solid var(--edge);background:#fff;border-radius:99px;padding:.35rem .75rem;color:var(--accent);font-size:.875rem;font-weight:700;min-height:44px}
+    .theme:hover,.menu:hover{background:var(--tint)}
+    .theme-dot{width:.74rem;height:.74rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--tint);flex:none}
+    .menu{display:none}
+    .glass{border:1px solid #fff;border-radius:22px;background:linear-gradient(135deg,#fff,var(--milk));box-shadow:0 0 0 1px var(--edge),0 12px 32px var(--shadow),inset 0 1px #fff;backdrop-filter:blur(12px)}
+    .hero{position:relative;isolation:isolate;overflow:hidden;border-radius:27px;margin-top:1.55rem;min-height:535px;display:grid;align-items:center;background:var(--deep);color:#fff;border:1px solid #fff;box-shadow:0 0 0 1px var(--edge),0 18px 40px var(--shadow)}
+    .hero-media,.hero-media img,.hero::after{position:absolute;inset:0;width:100%;height:100%}
+    .hero-media{z-index:-2}
+    .hero-media img{object-position:58% 50%}
+    .hero::after{content:"";z-index:-1;background:linear-gradient(90deg,rgba(var(--hero),.98),rgba(var(--hero),.87) 33%,rgba(var(--hero),.53) 56%,rgba(var(--hero),.07) 100%)}
+    .hero-copy{padding:clamp(1.35rem,5vw,4.8rem) clamp(1.35rem,5.3vw,5rem)}
+    .eyebrow{font-size:.875rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+    .hero .eyebrow{display:inline-block;border:1px solid #ffffff82;border-radius:99px;padding:.3rem .8rem;background:rgba(var(--hero),.65);color:#fff;letter-spacing:.085em;backdrop-filter:blur(10px)}
+    h1{margin-top:1rem;max-width:12ch;font-size:clamp(2.55rem,5.8vw,5.4rem);line-height:1.02}
+    h1 em{font-weight:500;color:#f8e0ef}
+    [data-theme=teal] h1 em{color:#daeee7}
+    .hero-copy p:not(.eyebrow){margin-top:1.2rem;max-width:43ch}
+    .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-top:1.35rem}
+    .button{display:inline-flex;min-height:46px;justify-content:center;align-items:center;gap:.55rem;padding:.6rem 1.1rem;border:1px solid var(--accent);border-radius:9px;background:var(--accent);color:white;font-size:.9375rem;font-weight:700;text-decoration:none;text-align:center}
+    .button:hover{background:var(--deep);border-color:var(--deep)}
+    .hero .button.primary{border-color:#fff;background:#fff;color:var(--deep)}
+    .hero .button.primary:hover{background:var(--tint);border-color:var(--tint)}
+    .hero .button.secondary{border-color:#ffffffb3;background:rgba(var(--hero),.68);color:#fff;backdrop-filter:blur(10px)}
+    .hero .button.secondary:hover{background:var(--deep)}
+    .hero .text-link{margin-top:.55rem;color:#fff}
+    .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.25rem;padding:.55rem 0}
+    .fact{display:flex;align-items:center;gap:.85rem;padding:.8rem clamp(.85rem,2.4vw,1.8rem)}
+    .fact+.fact{border-left:1px solid var(--edge)}
+    .fact strong,.fact div span{display:block}
+    .fact div span{color:var(--muted);font-size:.875rem}
+    .icon{display:grid;place-items:center;flex:none;width:2.5rem;height:2.5rem;border-radius:12px;background:var(--tint);color:var(--accent);border:1px solid #fff;box-shadow:0 0 0 1px var(--edge)}
+    .icon svg,.crest{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .icon svg{width:20px;height:20px}
+    .section{margin-top:clamp(3rem,7vw,6.4rem)}
+    .intro{margin-bottom:1.5rem}
+    .intro h2,.section-copy h2{margin-top:.38rem}
+    .intro>p:last-child,.section-copy>p:not(.eyebrow){margin-top:.75rem;color:var(--muted)}
+    .grid-two,.steps{display:grid;gap:1.15rem}
+    .grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .card{overflow:hidden;display:flex;flex-direction:column}
+    .photo{position:relative;display:grid;place-items:center;background:var(--tint);color:var(--accent);min-width:0}
+    .photo img{width:100%;height:100%}
+    .card .photo{aspect-ratio:2.25;overflow:hidden}
+    .card .photo img{position:absolute;inset:0}
+    .fallback{padding:1rem;text-align:center;font-weight:700}
+    .hero .fallback{position:absolute;right:1rem;bottom:1rem;color:var(--deep);background:white;border-radius:8px}
+    .card-content{display:flex;flex:1;flex-direction:column;padding:clamp(1.1rem,2.7vw,2rem)}
+    .card-content p,.step p{margin-top:.55rem;color:var(--muted)}
+    .card-content .actions{margin-top:auto;padding-top:.5rem;gap:.2rem 1.25rem}
+    .text-link{color:var(--accent)}
+    .text-link:hover{text-decoration-thickness:2px}
+    .split{display:grid;grid-template-columns:1.06fr 1fr;overflow:hidden;background:linear-gradient(130deg,#fff,var(--tint))}
+    .split .photo img{position:absolute;inset:0}
+    .split .photo{min-height:310px}
+    .section-copy{padding:clamp(1.3rem,4vw,3.6rem)}
+    .section-copy .text-link{margin-top:.5rem}
+    .steps{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;list-style:none}
+    .step{padding:clamp(1.05rem,2.7vw,2rem)}
+    .step h3{margin-top:.95rem}
+    .form-shell{display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(135deg,var(--tint),#fff)}
+    .form-shell form{margin:clamp(.8rem,2.8vw,2rem);padding:clamp(1rem,2.8vw,2rem);display:grid;gap:.8rem}
+    .form-shell form .button{justify-self:start}
+    label{display:grid;gap:.3rem;font-weight:700}
+    input{min-width:0;width:100%;min-height:46px;border:1px solid #797078;border-radius:8px;background:#fff;padding:.55rem .7rem;color:var(--ink);font-weight:400}
+    #demo-note{font-size:.9rem}
+    #form-status{border:1px solid var(--edge);border-radius:8px;background:var(--tint);padding:.7rem;color:var(--accent);font-weight:700}
+    footer{margin-top:clamp(3rem,7vw,6rem);background:var(--deep);color:white}
+    .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding-block:2.4rem}
+    footer h2{font-size:2rem}
+    footer p,footer address{margin-top:.65rem}
+    footer address{font-style:normal}
+    footer .text-link{color:#fff}
+    .footer-meta{border-top:1px solid #ffffff55;padding-block:.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 1rem;align-items:center;font-size:.875rem}
+    @media(max-width:1010px){
+      .topbar .wrap{flex-wrap:wrap}
+      .nav{order:3;justify-content:flex-start;width:100%;gap:0 1.25rem}
+      .js .menu{display:inline-flex}
+      .js .nav:not([data-open]){display:none}
+      .topbar .nav[data-open]{border-top:1px solid var(--edge);padding-top:.2rem}
+    }
+    @media(max-width:670px){
+      .wrap{width:calc(100% - 2rem)}
+      .topbar .wrap{min-height:62px}
+      .notice .wrap{gap:0 .65rem}
+      .notice p{padding-block:.35rem}
+      .nav-actions{gap:.35rem}
+      .hero{min-height:0;border-radius:18px;margin-top:1rem}
+      .hero-media{height:100%}
+      .hero::after{background:linear-gradient(110deg,rgba(var(--hero),.96),rgba(var(--hero),.83) 57%,rgba(var(--hero),.63))}
+      .hero-copy{padding-block:2.4rem}
+      .hero .text-link{margin-top:.4rem}
+      .facts,.grid-two,.steps,.split,.form-shell,.footer-grid{grid-template-columns:1fr}
+      .fact+.fact{border-left:0;border-top:1px solid var(--edge)}
+      .fact{padding:.62rem 1rem}
+      .split .photo{min-height:0;aspect-ratio:1.85}
+      .footer-grid{gap:1rem}
+    }
+    @media(max-width:359px){.brand span span{font-size:.875rem}.nav-actions{width:100%}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="notice">
+    <div class="wrap">
+      <p>Internship design proposal · Not the official school website</p>
+      <a href="./">← Back to case study</a>
+    </div>
+  </div>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#about" aria-label="École Globale, homepage">
+        <svg class="crest" viewBox="0 0 36 42" aria-hidden="true"><path d="m18 2 15 5v13c0 8-6 15-15 19C9 35 3 28 3 20V7l15-5Z"/><path d="M18 17c-2.5-2-4.5-2-7-1v9c2.5-1 4.5-1 7 1 2.5-2 4.5-2 7-1v-9c-2.5-1-4.5-1-7 1Zm0 0v9m0-16v3m-2-1.5h4"/></svg>
+        <span><strong>École Globale</strong><span>International Girls’ School</span></span>
+      </a>
+      <nav class="nav" id="school-nav" aria-label="School navigation">
+        <a href="#about">About</a>
+        <a href="#academics">Academics &amp; Boarding</a>
+        <a href="#wellbeing">Student Wellbeing</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Teal color theme" hidden><span class="theme-dot" aria-hidden="true"></span><span id="theme-label">Rose Glass</span></button>
+        <button class="menu" type="button" aria-controls="school-nav" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="about" class="hero" tabindex="-1" aria-labelledby="school-intro">
+      <figure class="hero-media" data-photo>
+        <img fetchpriority="high" src="showcase-media/campus.webp" width="1480" height="833" alt="Aerial view of the École Globale campus in the Doon Valley">
+        <figcaption class="fallback" hidden>Campus image unavailable</figcaption>
+      </figure>
+      <div class="hero-copy">
+        <p class="eyebrow">Dehradun, Uttarakhand · Grades IV–XII</p>
+        <h1 id="school-intro">An all-girls boarding school <em>in Dehradun</em></h1>
+        <p>École Globale International Girls’ School offers residential schooling with CBSE and Cambridge programmes in the Doon Valley.</p>
+        <div class="actions">
+          <a class="button primary" href="#enquire">Enquire about admissions <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="#admissions">View admission process</a>
+        </div>
+        <a class="text-link" href="https://www.ecoleglobale.com/about-us/about-school">About the school <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="facts glass" aria-label="School at a glance">
+      <div class="fact">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
+        <div><strong>Dehradun</strong><span>Uttarakhand, India</span></div>
+      </div>
+      <div class="fact">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2.5v5c4 3 8 3 12 0v-5m4-2.5v7"/></svg></span>
+        <div><strong>Grades IV–XII</strong><span>Admission grade range</span></div>
+      </div>
+      <div class="fact">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/></svg></span>
+        <div><strong>CBSE &amp; Cambridge</strong><span>Academic programmes</span></div>
+      </div>
+    </section>
+    <section class="section" id="academics" tabindex="-1" aria-labelledby="learning-title">
+      <header class="intro">
+        <p class="eyebrow">Learning &amp; living</p>
+        <h2 id="learning-title">Academics &amp; boarding</h2>
+        <p>Explore what your daughter can study and how daily life is organised on campus.</p>
+      </header>
+      <div class="grid-two">
+        <article class="glass card">
+          <figure class="photo" data-photo><img loading="lazy" src="showcase-media/academics.webp" width="600" height="350" alt="École Globale students working on a science experiment"><figcaption class="fallback" hidden>Academic life image unavailable</figcaption></figure>
+          <div class="card-content">
+            <h3>Academics</h3>
+            <p>Explore the school’s CBSE and Cambridge programmes.</p>
+            <div class="actions">
+              <a class="text-link" href="https://www.ecoleglobale.com/academic/about-cbse-programme">CBSE programme <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://www.ecoleglobale.com/academic/about-cie-programme">Cambridge programme <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="glass card">
+          <figure class="photo" data-photo><img loading="lazy" src="showcase-media/boarding.webp" width="600" height="350" alt="École Globale students taking part in a school ceremony"><figcaption class="fallback" hidden>Campus life image unavailable</figcaption></figure>
+          <div class="card-content">
+            <h3>Boarding &amp; facilities</h3>
+            <p>See how boarding houses, the dining hall and the infirmary fit into daily life.</p>
+            <div class="actions">
+              <a class="text-link" href="https://www.ecoleglobale.com/pastoral-care/overview">Boarding life <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://www.ecoleglobale.com/campus-and-facilities">Campus &amp; facilities <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section glass split" id="wellbeing" tabindex="-1" aria-labelledby="wellbeing-title">
+      <figure class="photo" data-photo><img loading="lazy" src="showcase-media/wellbeing.webp" width="600" height="350" alt="École Globale students together in school uniform"><figcaption class="fallback" hidden>Student wellbeing image unavailable</figcaption></figure>
+      <div class="section-copy">
+        <p class="eyebrow">Care on campus</p>
+        <h2 id="wellbeing-title">Safety &amp; student wellbeing</h2>
+        <p>The school describes visitor ID checks, supervision in boarding houses, and support from the pastoral team, a counsellor and medical staff.</p>
+        <a class="text-link" href="https://www.ecoleglobale.com/student-life/safety-well-being">Read the school’s safety information <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="section" id="admissions" tabindex="-1" aria-labelledby="admissions-title">
+      <header class="intro">
+        <p class="eyebrow">Admissions</p>
+        <h2 id="admissions-title">How admission works</h2>
+        <p>Here’s an overview of the school’s published process. You can ask a question before starting registration.</p>
+      </header>
+      <ol class="steps">
+        <li class="glass step"><span class="icon" aria-hidden="true">01</span><h3>Register</h3><p>Submit the registration form with the required documents and registration fee.</p></li>
+        <li class="glass step"><span class="icon" aria-hidden="true">02</span><h3>Assessment &amp; interaction</h3><p>The school assesses candidates and holds an interaction as described in its admission procedure.</p></li>
+        <li class="glass step"><span class="icon" aria-hidden="true">03</span><h3>Admission decision</h3><p>Offers are subject to the school’s admission criteria. Registration does not guarantee admission.</p></li>
+      </ol>
+      <div class="actions">
+        <a class="text-link" href="https://www.ecoleglobale.com/admission/admission-procedure">Full admission procedure <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://www.ecoleglobale.com/admission/fees-structure">Fee structure <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="section glass form-shell" id="enquire" tabindex="-1" aria-labelledby="enquire-title">
+      <div class="section-copy">
+        <p class="eyebrow">Have a question?</p>
+        <h2 id="enquire-title">Enquire about admissions</h2>
+        <p>An enquiry is not an application. Use this form to try the proposed enquiry experience.</p>
+        <p id="demo-note"><strong>Demo only:</strong> Use sample details. Nothing is sent or saved.</p>
+        <a class="text-link" href="https://www.ecoleglobale.com/contact">For real enquiries, contact the school <span aria-hidden="true">↗</span></a>
+      </div>
+      <form class="glass" id="enquiry-form" aria-labelledby="enquire-title" aria-describedby="demo-note" autocomplete="off">
+        <label>Parent or guardian name<input type="text" required></label>
+        <label>Email address<input type="email" required></label>
+        <label>Phone number<input type="tel" required></label>
+        <button class="button" type="submit" disabled>Submit demo enquiry <span aria-hidden="true">→</span></button>
+        <p id="form-status" role="status" tabindex="-1" hidden>Demo complete. No information was sent to the school.</p>
+        <noscript><p>Enable JavaScript to try the demo form.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer id="contact" tabindex="-1" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2 id="contact-title">Contact the school</h2>
+          <address>Village Horawalla, Near Sahaspur<br>Dehradun – 248197, Uttarakhand, India</address>
+        </div>
+        <div>
+          <a class="text-link" href="tel:+919557291888">+91 9557291888</a><br>
+          <a class="text-link" href="mailto:ecoleglobale@gmail.com">ecoleglobale@gmail.com</a><br>
+          <a class="text-link" href="https://www.ecoleglobale.com/contact">Official contact page <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>Independent internship showcase · Photography from the <a class="text-link" href="https://www.ecoleglobale.com/">official École Globale website</a>.</span>
+        <a class="text-link" href="#about">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const root = document.documentElement;
+    const theme = document.querySelector(".theme");
+    const themeLabel = document.querySelector("#theme-label");
+    const menu = document.querySelector(".menu");
+    const nav = document.querySelector("#school-nav");
+    const form = document.querySelector("#enquiry-form");
+    const status = document.querySelector("#form-status");
+    root.classList.add("js");
+
+    theme.addEventListener("click", () => {
+      const teal = root.dataset.theme === "rose";
+      root.dataset.theme = teal ? "teal" : "rose";
+      theme.setAttribute("aria-checked", String(teal));
+      themeLabel.textContent = teal ? "Teal Glass" : "Rose Glass";
+    });
+    theme.hidden = false;
+
+    function setMenu(open) {
+      nav.toggleAttribute("data-open", open);
+      menu.setAttribute("aria-expanded", String(open));
+      menu.textContent = open ? "Close menu" : "Menu";
+    }
+    menu.addEventListener("click", () => setMenu(!nav.hasAttribute("data-open")));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && nav.hasAttribute("data-open")) {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+    matchMedia("(max-width:1010px)").addEventListener("change", () => setMenu(false));
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const id = link.getAttribute("href").slice(1);
+        const target = document.getElementById(id);
+        if (!target) return;
+        event.preventDefault();
+        setMenu(false);
+        if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+        target.focus({preventScroll:true});
+        target.scrollIntoView({block:"start"});
+      });
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      form.reset();
+      status.hidden = false;
+      status.focus();
+    });
+    form.addEventListener("input", () => { status.hidden = true; });
+    form.querySelector("button").disabled = false;
+
+    document.querySelectorAll("[data-photo]").forEach((figure) => {
+      const image = figure.querySelector("img");
+      const showFallback = () => {
+        image.hidden = true;
+        figure.querySelector(".fallback").hidden = false;
+      };
+      image.addEventListener("error", showFallback);
+      if (image.complete && image.naturalWidth === 0) showFallback();
+    });
+  </script>
+</body>
+</html>
